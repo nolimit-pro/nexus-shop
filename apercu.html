@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>NOLIMIT NEXUS — Aperçu Premium</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS EXISTANTS -->
+    <link rel="stylesheet" href="apercu.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR (inchangée visuellement) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>NEXUS</h2>
+                <span class="badge premium">Premium</span>
+            </div>
+
+            <a href="index.html" class="back-btn">
+                ← Retour au site
+            </a>
+
+
+            <nav class="sidebar-nav">
+                <a href="#dashboard" data-page="dashboard" class="nav-item active">Dashboard</a>
+                <a href="#onboarding" data-page="onboarding" class="nav-item">Onboarding</a>
+                <a href="#project" data-page="project" class="nav-item">Projet</a>
+                <a href="#validation" data-page="validation" class="nav-item">Validation</a>
+                <a href="#branding" data-page="branding" class="nav-item">Branding</a>
+                <a href="#finance" data-page="finance" class="nav-item">Finances</a>
+                <a href="#roadmap" data-page="roadmap" class="nav-item">Roadmap</a>
+                <a href="#settings" data-page="settings" class="nav-item">Paramètres</a>
+            </nav>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main-content">
+
+            <!-- DASHBOARD -->
+            <section class="page" id="dashboard">
+                <h1>Dashboard</h1>
+
+                <div class="card">
+                    <h3>Progression globale</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width:34%"></div>
+                    </div>
+                    <p><strong>34%</strong> du projet complété</p>
+                </div>
+
+                <div class="card">
+                    <h3>Projet actif</h3>
+                    <p><strong>NOLIMIT-NEXUS</strong></p>
+                    <p>Objectif : <strong>1500€ / mois</strong></p>
+                </div>
+            </section>
+
+            <!-- ONBOARDING -->
+            <section class="page hidden" id="onboarding">
+                <h1>Onboarding</h1>
+
+                <div class="card">
+                    <label>Objectif</label>
+                    <select>
+                        <option>Vivre de mon projet</option>
+                    </select>
+
+                    <label>Temps disponible / semaine</label>
+                    <select>
+                        <option>5–10 heures</option>
+                    </select>
+
+                    <label>Compétences</label>
+                    <input type="text" value="HTML, CSS, Android, Shopify, TikTok" />
+                </div>
+            </section>
+
+            <!-- PROJECT -->
+            <section class="page hidden" id="project">
+                <h1>Projet</h1>
+
+                <div class="card">
+                    <label>Nom du projet</label>
+                    <input type="text" value="NOLIMIT-NEXUS" />
+
+                    <label>Description</label>
+                    <textarea>Application Android pour structurer et lancer un business digital.</textarea>
+
+                    <label>Objectif mensuel (€)</label>
+                    <input type="number" value="1500" />
+                </div>
+            </section>
+
+            <!-- VALIDATION -->
+            <section class="page hidden" id="validation">
+                <h1>Validation</h1>
+
+                <div class="card">
+                    <textarea>
+Hypothèse validée :
+- Besoin d’une app simple
+- Intérêt confirmé sur réseaux
+- MVP en cours
+        </textarea>
+                </div>
+            </section>
+
+            <!-- BRANDING -->
+            <section class="page hidden" id="branding">
+                <h1>Branding</h1>
+
+                <div class="card">
+                    <label>Nom de marque</label>
+                    <input type="text" value="NOLIMIT" />
+
+                    <label>Promesse</label>
+                    <input type="text" value="Passe de l’idée à l’exécution." />
+                </div>
+            </section>
+
+            <!-- FINANCE -->
+            <section class="page hidden" id="finance">
+                <h1>Finances</h1>
+
+                <div class="card">
+                    <label>Prix</label>
+                    <input type="number" value="9.99" />
+
+                    <label>Coût</label>
+                    <input type="number" value="1.20" />
+
+                    <label>Objectif mensuel</label>
+                    <input type="number" value="1500" />
+                </div>
+            </section>
+
+            <!-- ROADMAP -->
+            <section class="page hidden" id="roadmap">
+                <h1>Roadmap</h1>
+
+                <ul class="task-list">
+                    <li class="done">Landing page + APK</li>
+                    <li>Page aperçu premium</li>
+                    <li>Pricing & monétisation</li>
+                </ul>
+            </section>
+
+            <!-- SETTINGS -->
+            <section class="page hidden" id="settings">
+                <h1>Paramètres</h1>
+
+                <div class="card">
+                    <p>Version : <strong>Premium (aperçu)</strong></p>
+                    <p>Données figées (démo)</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- JS APERÇU -->
+    <script src="apercu.js"></script>
+</body>
+
+</html>

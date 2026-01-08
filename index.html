@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NOLIMIT-NEXUS — Téléchargement</title>
+  <meta name="description" content="NOLIMIT-NEXUS : l'app Android NOLIMIT. Téléchargement APK + aperçu de la version Premium." />
+
+  <style>
+    :root{
+      --bg:#0b0b10; --card:#121225; --txt:#f4f4ff; --muted:#b7b7d6;
+      --accent:#7c5cff; --accent2:#22d3ee; --border: rgba(255,255,255,.10);
+    }
+    *{ box-sizing:border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; }
+    body{
+      margin:0; color:var(--txt);
+      background:
+        radial-gradient(900px 500px at 20% 0%, rgba(124,92,255,.25), transparent 60%),
+        radial-gradient(800px 500px at 90% 10%, rgba(34,211,238,.18), transparent 60%),
+        var(--bg);
+    }
+    a{ color:inherit; }
+
+    .wrap{ min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
+    .container{ width:min(1100px, 100%); }
+
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+      padding:14px 0; margin-bottom:14px;
+    }
+    .brand{ display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .logo{
+      width:44px; height:44px; border-radius:14px;
+      background:linear-gradient(135deg, var(--accent), var(--accent2));
+      display:grid; place-items:center; font-weight:900; color:#05050a;
+      box-shadow: 0 14px 30px rgba(124,92,255,.25);
+    }
+    .brand strong{ letter-spacing:.3px; }
+    .navlinks{ display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      text-decoration:none; color:var(--muted);
+      font-size:13px;
+    }
+    .pill:hover{ filter:brightness(1.08); }
+
+    .hero{
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border-radius:22px;
+      overflow:hidden;
+    }
+    .heroInner{
+      display:grid; grid-template-columns: 1.2fr .8fr; gap:18px;
+      padding:22px;
+    }
+    @media (max-width: 900px){
+      .heroInner{ grid-template-columns:1fr; }
+    }
+
+    h1{ margin:0; font-size:clamp(26px, 3.4vw, 42px); line-height:1.1; }
+    .subtitle{ margin:10px 0 0; color:var(--muted); line-height:1.6; font-size:clamp(14px, 1.8vw, 16px); }
+
+    .badges{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    .panel{
+      border:1px solid var(--border);
+      background: rgba(18,18,37,.65);
+      border-radius:18px;
+      padding:16px;
+    }
+
+    .cta{
+      display:flex; flex-direction:column; gap:10px;
+    }
+    .btn{
+      display:inline-flex; width:100%;
+      justify-content:center; align-items:center; gap:10px;
+      padding:14px 16px; border-radius:16px; border:0; cursor:pointer;
+      background:linear-gradient(135deg, var(--accent), var(--accent2));
+      color:#05050a; font-weight:900; font-size:16px;
+      text-decoration:none;
+    }
+    .btn:hover{ filter:brightness(1.05); }
+    .btnSecondary{
+      display:inline-flex; width:100%;
+      justify-content:center; align-items:center; gap:10px;
+      padding:13px 16px; border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--txt); font-weight:800; font-size:15px;
+      text-decoration:none;
+    }
+
+    .small{ color:var(--muted); font-size:13px; line-height:1.5; margin:0; }
+
+    .features{
+      display:grid; grid-template-columns: repeat(3, 1fr);
+      gap:12px; padding:0 22px 22px;
+    }
+    @media (max-width: 900px){ .features{ grid-template-columns:1fr; } }
+
+    .feat h3{ margin:0 0 6px; font-size:15px; }
+    .feat p{ margin:0; color:var(--muted); line-height:1.5; font-size:13px; }
+
+    .foot{
+      margin-top:14px; color:rgba(183,183,214,.85);
+      font-size:12px; text-align:center;
+    }
+    code.inline{
+      padding:2px 6px; border-radius:8px;
+      background: rgba(255,255,255,.06); border:1px solid var(--border);
+      color: var(--txt);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="container">
+
+      <header class="nav">
+        <a class="brand" href="./index.html">
+          <div class="logo">NL</div>
+          <div>
+            <strong>NOLIMIT</strong><br/>
+            <span style="color:var(--muted); font-size:12px;">NEXUS</span>
+          </div>
+        </a>
+      </header>
+
+      <section class="hero">
+        <div class="heroInner">
+          <div class="panel">
+            <h1>NOLIMIT-NEXUS<br/>l’app qui connecte ton écosystème NOLIMIT</h1>
+            <p class="subtitle">
+              NOLIMIT-NEXUS est une application Android qui centralise tes outils NOLIMIT :
+              accès rapide aux modules, interface propre, et expérience optimisée.
+              <br/><br/>
+              👉 Tu peux aussi voir une page statique qui présente <strong>NOLIMIT-NEXUS</strong>
+            </p>
+
+            <div class="badges">
+              <span class="badge">📱 Android (APK)</span>
+              <span class="badge">⚡ Rapide & légère</span>
+              <span class="badge">🔒 Données contrôlées</span>
+              <span class="badge">💎 Option Premium</span>
+            </div>
+          </div>
+
+          <aside class="panel cta" id="download">
+            <a class="btn" href="./NOLIMIT-NEXUS.apk" download>⬇️ Télécharger l’APK</a>
+            <a class="btnSecondary" href="./apercu.html">👀 Voir l’aperçu de la version Premium</a>
+
+            <p class="small">
+              <strong>Installation :</strong><br/>
+              1) Ouvre le fichier APK téléchargé<br/>
+              2) Autorise “Sources inconnues” si demandé<br/>
+              3) Installe puis lance l’app
+            </p>
+
+            <p class="small">
+              <strong>Info :</strong><br>NOLIMIT-NEXUS est disponible sur le <a href="https://rttr2023.github.io/nolimit-nexus/">web</a> et via l’application.<br><br>
+Merci de rester sur le même support que celui utilisé au départ (web ou app) afin d’éviter toute incohérence de données.
+            </p>
+          </aside>
+        </div>
+
+        <div class="features">
+          <div class="panel feat">
+            <h3>🎛️ Centralisation</h3>
+            <p>Un hub pour naviguer vite entre les modules NOLIMIT, sans te perdre.</p>
+          </div>
+          <div class="panel feat">
+            <h3>💎 Premium</h3>
+            <p>Des écrans et outils avancés (présentés dans l’aperçu Premium).</p>
+          </div>
+          <div class="panel feat">
+            <h3>🧠 Expérience</h3>
+            <p>Design clean, lisible, et pensé mobile.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="foot">
+        Fichier APK : <code class="inline">NOLIMIT-NEXUS.apk</code>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
